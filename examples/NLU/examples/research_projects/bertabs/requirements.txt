@@ -1,4 +1,4 @@
-transformers == 3.5.1
+transformers == 5.25.0
 
 # For ROUGE
 nltk
